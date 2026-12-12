@@ -1,6 +1,6 @@
 cask "performance-monitor" do
   version "1.5.0"
-  sha256 :no_check # replaced with the real checksum by the first release
+  sha256 "0000000000000000000000000000000000000000000000000000000000000000" # set by the release workflow
 
   url "https://github.com/mariotristan/performancemonitor/releases/download/v#{version}/PerformanceApp.zip"
   name "Performance Monitor"
